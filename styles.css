@@ -1,0 +1,372 @@
+/* Layout wrapper */
+#wrapper {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* Background + base */
+body {
+    background-color: #FCFCFC;
+    font-family: "Open Sans", sans-serif;
+}
+
+a {
+    color: #DF5454;
+    text-decoration: none;
+}
+
+
+/* FIXED FLEX LAYOUT */
+.item {
+    display: flex;
+    align-items: center;   /* CENTER vertically */
+    justify-content: center;
+    gap: 40px;
+    padding-top: 40px;
+}
+
+/* FIX IMAGE (remove weird margin pushing it upward) */
+.image img {
+    width: 430px;
+    margin-top: 60px;   
+
+}
+
+
+.text {
+    margin-top: 0;
+}
+
+
+
+/* Logo */
+.title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.title h1 {
+    font-size: 35px;
+    font-family: cocogoose;
+    color: #F29D38;
+}
+
+/* Main login box */
+.main-box {
+    background-color: #F2E3D1;
+    padding: 25px;
+    border-radius: 8px;
+    width: 350px;           /* keeps layout clean */
+}
+
+
+/* Header text */
+.sentence1 h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.sentence1 p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #9C9084;
+}
+
+
+/* Section labels */
+.main-box h1 {
+    font-size: 15px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #525252;
+}
+
+/* Input fields */
+.input-field {
+    width: 300px;            /* makes both equal */
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border: 1px solid #e0e0e0;
+    background-color: #fff;
+    font-size: 14px;
+    color: #555;
+}
+
+.sentence3 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.forgot {
+    width: 300px;   /* same width as input field */
+    text-align: right;
+    margin-top: 4px;
+}
+
+.forgot a {
+    font-size: 13px;
+    font-weight: bold;
+    color: #DF5454;
+    text-decoration: none;
+}
+
+
+/* Forgot password */
+.password {
+    text-align: right;
+    margin-top: 6px;
+}
+
+.password p {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Login Button */
+.button {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn-login {
+    background-color: #FF9C51;
+    color: #fff;
+    padding: 12px 110px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background-color: #f18b3a;
+}
+
+/* Divider */
+.sentence4 {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.sentence4 p {
+    font-size: 12px;
+    color: #9D9D9D;
+}
+
+/* Social Buttons */
+.social-btn {
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    cursor: pointer;
+    border: 1px solid #e6e6e6;
+}
+
+.social-btn img {
+    width: 22px;
+}
+
+.social-btn p {
+    margin-left: 10px;
+    font-size: 14px;
+    color: #555;
+    font-weight: 600;
+}
+
+/* Signup link */
+.account {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* TOP NAV */
+.top-nav {
+    background-color: #F2E3D1;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo {
+    width: 35px;
+}
+
+.nav-title {
+    font-size: 26px;
+    font-family: cocogoose;
+    color: #F29D38;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    font-size: 15px;
+    color: #555;
+    text-decoration: none;
+}
+
+.nav-links a.active {
+    font-weight: bold;
+    color: #F29D38;
+}
+
+
+/* PAGE WRAPPER */
+.home-wrapper {
+    width: 1100px;
+    margin: 30px auto;
+}
+
+
+/* SEARCH SECTION */
+.search-container {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.search-btn {
+    padding: 12px 25px;
+    background-color: #FF9C51;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* TWO-COLUMN LAYOUT */
+.home-columns {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 25px;
+}
+
+
+/* LEFT COLUMN */
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.job-card {
+    background-color: #fff;
+    border: 1px solid #e4e4e4;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.job-card h3 {
+    font-size: 16px;
+}
+
+.company {
+    font-size: 13px;
+    color: #777;
+}
+
+.details {
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+
+/* RIGHT COLUMN */
+.details-box {
+    background-color: #fff;
+    border: 1px solid #e4e4e4;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.hiring-img {
+    width: 160px;
+    height: auto;
+}
+
+.job-badges {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.badge {
+    background-color: #F2E3D1;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 50px;
+}
+
+.subheading {
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+.job-text {
+    font-size: 14px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.job-list li {
+    font-size: 14px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.apply-row {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.apply-btn {
+    background-color: #FF9C51;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.save-btn {
+    background-color: white;
+    color: #FF9C51;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: 2px solid #FF9C51;
+    cursor: pointer;
+}
+
